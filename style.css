@@ -1,0 +1,443 @@
+/* -------------------------
+   GLOBAL
+---------------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat', sans-serif;
+}
+body{
+    background:#0d0d0d;
+    color:#e9e9e9;
+}
+
+/* -------------------------
+   HEADER
+---------------------------*/
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px 30px;
+    background:#131313;
+    border-bottom:1px solid #2e2e2e;
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:800;
+    color:gold;
+    letter-spacing:1px;
+}
+#searchCity{
+    padding:8px 14px;
+    width:230px;
+    border-radius:6px;
+    border:1px solid #555;
+    background:#1c1c1c;
+    color:white;
+}
+
+nav a{
+    margin-right:14px;
+    font-weight:600;
+    text-decoration:none;
+    color:gold;
+}
+nav a:hover{
+    color:white;
+}
+
+/* -------------------------
+   SLIDER
+---------------------------*/
+.slider {
+      width: 100%;
+      overflow: hidden;
+      background: #000;
+      position: relative;
+    }
+
+    .slides {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      animation: slide 20s linear infinite;
+      width: max-content;
+    }
+
+    .slides img {
+      width: 500px;
+      height: 300px;
+      object-fit: cover;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    @keyframes slide {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+
+
+
+
+
+
+
+
+/* -------------------------
+   TITLES
+---------------------------*/
+section h2{
+    font-weight:800;
+    text-align:center;
+    margin:25px 0 10px;
+    color:#ffdf4c;
+    letter-spacing:1px;
+    text-transform:uppercase;
+}
+
+/* -------------------------
+   GENRE FILTER
+---------------------------*/
+#genreFilter{
+    display:block;
+    margin:auto;
+    background:#181818;
+    border:1px solid #444;
+    color:white;
+    padding:6px;
+    border-radius:6px;
+}
+
+/* -------------------------
+   MOVIES GRID
+---------------------------*/
+.movieContainer{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+    gap:22px;
+    padding:20px 30px 40px;
+}
+.movie{
+    background:#1a1a1a;
+    border-radius:12px;
+    padding:10px;
+    cursor:pointer;
+    transition:0.25s;
+    text-align:center;
+    border:1px solid #222;
+}
+.movie:hover{
+    transform:scale(1.06);
+    box-shadow:0px 0px 12px rgba(255,215,0,0.4);
+}
+.movie img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:8px;
+}
+.movieTitle{
+    font-weight:800;
+    letter-spacing:.3px;
+    margin-top:6px;
+    color:gold;
+}
+.movieInfo{
+    font-weight:500;
+    font-size:12px;
+    margin-top:2px;
+    color:#cfcfcf;
+}
+
+/* -------------------------
+   CITY RESULT
+---------------------------*/
+#cityResult{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    padding:12px 30px;
+}
+.cityBox{
+    padding:10px 15px;
+    border-radius:8px;
+    background:#181818;
+    color:gold;
+    border:1px solid #333;
+    transition:.25s;
+}
+.cityBox:hover{
+    background:gold;
+    color:#111;
+}
+
+/* -------------------------
+   MODAL POPUP
+---------------------------*/
+.modal{
+    display:none;
+    position:fixed;
+    justify-content:center;
+    align-items:center;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    background:rgba(0,0,0,0.75);
+}
+.modalContent{
+    width:330px;
+    background:#1a1a1a;
+    border-radius:12px;
+    padding:20px;
+    text-align:center;
+    border:1px solid #333;
+}
+.modalContent img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:12px;
+}
+.modalContent h3{
+    color:gold;
+    margin-bottom:8px;
+}
+.modalContent p{
+    font-size:14px;
+}
+#closeModal{
+    float:right;
+    color:gold;
+    font-size:22px;
+    margin-top:-4px;
+    cursor:pointer;
+}
+
+.aboutSection, .creatorSection{
+    padding:30px;
+    text-align:center;
+}
+
+.aboutBox, .creatorBox{
+    max-width:750px;
+    margin:auto;
+    background:#1a1a1a;
+    color:#e9e9e9;
+    border-radius:12px;
+    padding:20px 30px;
+    border:1px solid #333;
+}
+
+.aboutBox p, .creatorBox p{
+    margin-bottom:12px;
+    line-height:1.5;
+}
+
+
+/* -------------------------
+   RESPONSIVE
+---------------------------*/
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+        gap:12px;
+    }
+    .slider{
+        height:160px;
+    }
+    .slides img{
+        height:160px;
+    }
+}
+
+/* FOOTER */
+
+.footer {
+    background: #001f3f;
+    color: #fff;
+    padding: 40px 20px;
+    margin-top: 50px;
+    font-family: sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    width: 23%;
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-section a {
+    display: block;
+    color: #ddd;
+    margin: 5px 0;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: yellow;
+}
+
+.footerLogo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.medsos a {
+    margin-right: 10px;
+    color: #ccc;
+}
+
+.medsos a:hover {
+    color: yellow;
+}
+
+.cityBox {
+    background: #111;
+    border: 1px solid #333;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+    color: white;
+    width: 300px;
+}
+
+.cityBox h3 {
+    color: yellow;
+}
+
+.cityBox ul {
+    list-style: none;
+    padding: 0;
+}
+
+.cityBox li {
+    margin: 5px 0;
+}
+
+.citySection {
+    width: 100%;
+    padding: 20px;
+    background: #111;
+    color: #fff;
+    margin-top: 20px;
+    border-top: 2px solid #444;
+}
+
+.cityTitle {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.cityInput {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+.cityContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.cityBox {
+    background: #222;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.cityBox h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.cityBox ul {
+    margin-left: 15px;
+}
+
+.cityBox li {
+    margin-bottom: 5px;
+}
+
+/* Container untuk daftar kota */
+#cityList {
+    display: flex;
+    flex-wrap: nowrap;        /* supaya tetap menyamping */
+    overflow-x: auto;         /* bisa digeser kiri–kanan */
+    gap: 15px;
+    padding: 10px;
+    scroll-behavior: smooth;  /* halus waktu scroll */
+}
+
+/* Card kota */
+.cityBox {
+    min-width: 220px;
+    background: #1b1b1b;
+    border-radius: 12px;
+    padding: 15px;
+    color: white;
+    flex-shrink: 0;           /* penting agar tidak mengecil */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    transition: 0.2s;
+}
+
+.cityBox:hover {
+    transform: translateY(-5px);
+}
+
+/* Judul kota */
+.cityBox h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #ffdd57;
+}
+
+/* List bioskop */
+.cityBox ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.cityBox li {
+    margin: 5px 0;
+    font-size: 14px;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ChinaPLEX XXI - Coming Soon & Now Playing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header> 
+    <div class="logo">🎬 ChinaPLEX</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+ 
+</header>
+
+<!-- Banner Slider -->
+<div class="slider" >    
+    <div class="slides" style="background-color: burlywood;">
+        <img src="foto/foto11.jpg" alt="">
+        <img src="foto/foto22.jpg" alt="">
+        <img src="foto/foto33.jpg" alt="">
+        <img src="foto/foto44.jpg" alt="">
+        <img src="foto/foto11.jpg" alt="">
+        <img src="foto/foto22.jpg" alt="">
+        <img src="foto/foto33.jpg" alt="">
+        <img src="foto/foto44.jpg" alt="">
+    </div>
+</div>
+
+<section class="citySection">
+    <h2 class="cityTitle">Cari Kota & Daftar Bioskop</h2>
+
+    <input type="text" id="searchCity" placeholder="Cari kota..." class="cityInput">
+
+    <div id="cityResult" class="cityContainer"></div>
+</section>
+
+<section class="cityListSection">
+    <div id="cityListContainer" class="cityListContainer"></div>
+</section>
+
+
+<section class="theaterSection">
+    <h2>Pilih Kota & Bioskop</h2>
+    <div id="cityList"></div>
+</section>
+
+
+<section>
+    <h2>🎞️ NOW PLAYING</h2>
+    <select id="genreFilter">
+        <option value="all">Semua Genre</option>
+        <option value="ak">Aksi</option>
+        <option value="hr">Horor</option>
+        <option value="anm">Animasi</option>
+        <option value="dr">Drama</option>
+        <option value="sf">Sci-Fi</option>
+    </select>
+    <div id="nowPlaying" class="movieContainer"></div>
+</section>
+
+<section>
+    <h2>COMING SOON</h2>
+    <div id="comingSoon" class="movieContainer"></div>
+</section>
+
+<!-- POPUP MODAL -->
+<div id="popup" class="modal">
+    <div class="modalContent">
+        <span id="closeModal">×</span>
+        <img id="popupImg">
+        <h3 id="popupTitle"></h3>
+        <p id="popupDesc"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
